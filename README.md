@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🏢 Warehouse-Copilot: نظام إدارة المخزن الأمني
+# 🏢 Warehouse-Copilot: Security Warehouse Management System
 
-### Security Warehouse Management System  
+### نظام إدارة المخزن الأمني  
 **Your Complete Solution for National Guard Inventory & Assets Management**
 
 <p>
@@ -18,181 +18,181 @@
 
 ---
 
-## 📌 ما هو Warehouse-Copilot؟
+## 📌 What is Warehouse-Copilot?
 
-**نظام متكامل وآمن 100% لإدارة المخزن والتجهيزات والموارد للوحدات الأمنية التابعة للحرس الوطني التونسي.** يوفر لوحة تحكم مركزية متقدمة مع دعم كامل للعربية وصلاحيات متعددة المستويات.
+**A complete and secure system for managing warehouses, equipment, and resources for the security units of the Tunisian National Guard.** It provides an advanced central dashboard with full Arabic support and multi-level permissions.
 
-### 🎯 الرؤية
-بناء نظام موثوق وآمن وفعال يسمح للقادة الأمنيين بإدارة موارد وحداتهم بشفافية كاملة وتدقيق شامل.
+### 🎯 Vision
+To build a reliable, secure, and efficient system that allows security commanders to manage their units' resources with full transparency and comprehensive auditing.
 
-### ✨ الميزات الأساسية  
-- ✅ **دعم كامل للغة العربية** مع واجهة RTL احترافية وحروف عربية في التقارير
-- ✅ **نظام تحكم وصول متقدم** يعتمد على 6 أدوار مع Row-Level Security على البيانات
-- ✅ **جميع 22 ضعف أمني تم إصلاحها** (4 حرجة + 7 عالية + 6 متوسطة + 5 منخفضة)
-- ✅ **لوحة مراقبة مركزية** للمسؤولين مع إحصائيات حية وتنبيهات فورية
-- ✅ **تقارير متقدمة** مع تصدير إلى PDF و Excel وإمكانية الطباعة
-- ✅ **سجلات تدقيق شاملة** لكل العمليات مع إمكانية البحث المتقدم
-- ✅ **أمان على مستوى المؤسسة** مع Helmet headers (15+ نوع حماية) و Rate limiting
-- ✅ **كلمات مرور قوية** (8+ أحرف مع uppercase + lowercase + رقم + رمز خاص)
-- ✅ **صور عالية الدقة** لإدارة المستودعات والموارد والوثائق الرقمية
+### ✨ Core Features  
+- ✅ **Full Arabic language support** with a professional RTL interface and Arabic text in reports
+- ✅ **Advanced access control system** based on 6 roles with Row-Level Security on data
+- ✅ **All 22 security vulnerabilities fixed** (4 critical + 7 high + 6 medium + 5 low)
+- ✅ **Central monitoring dashboard** for administrators with live statistics and instant alerts
+- ✅ **Advanced reports** with export to PDF and Excel and print support
+- ✅ **Comprehensive audit logs** for every operation with advanced search
+- ✅ **Enterprise-level security** with Helmet headers (15+ protection types) and rate limiting
+- ✅ **Strong passwords** (8+ characters with uppercase + lowercase + number + special character)
+- ✅ **High-resolution images** for managing warehouses, resources, and digital documents
 
-### 📊 الإحصائيات
-- **17 صفحة رئيسية** مع واجهات احترافية وتفاعلية
-- **80+ نقطة اتصال API** لكل العمليات والاستعلامات
-- **17 جدول قاعدة بيانات** مع تكامل كامل وعلاقات آمنة
-- **6 أدوار مستخدمين** مع صلاحيات موزعة وقابلة للتخصيص
-- **100% TypeScript** لضمان Type Safety والتطوير الآمن
-- **صفر ثغرات حرجة** في الاختبار الأمني الشامل
+### 📊 Statistics
+- **17 main pages** with professional, interactive interfaces
+- **80+ API endpoints** for all operations and queries
+- **17 database tables** with full integrity and secure relations
+- **6 user roles** with distributed, customizable permissions
+- **100% TypeScript** to ensure type safety and secure development
+- **Zero critical vulnerabilities** in the comprehensive security test
 
 </div>
 
 ---
 
-## 🚀 البدء السريع
+## 🚀 Quick Start
 
-### التشغيل بـ Docker (30 ثانية) ⚡
+### Run with Docker (30 seconds) ⚡
 
-أسرع طريقة للبدء - كل شيء في حاوية واحدة:
+The fastest way to get started - everything in a single container setup:
 
 ```bash
-# 1. استنساخ المستودع
+# 1. Clone the repository
 git clone <repository-url>
 cd whearhouse-copilot
 
-# 2. تشغيل جميع الخدمات
+# 2. Start all services
 docker compose up --build
 
-# 3. انتظر 15-20 ثانية حتى تكتمل التهيئة
-# يمكنك رؤية الرسالة: "Backend listening on 4000"
+# 3. Wait 15-20 seconds for initialization to complete
+# You will see the message: "Backend listening on 4000"
 ```
 
-**ثم افتح المتصفح:**
-- 🌐 **الواجهة الرئيسية:** http://localhost:3002
-- 🔌 **API Backend:** http://localhost:4000
-- 🗄️ **قاعدة البيانات:** localhost:5434
+**Then open your browser:**
+- 🌐 **Main interface:** http://localhost:3002
+- 🔌 **Backend API:** http://localhost:4000
+- 🗄️ **Database:** localhost:5434
 
-**بيانات دخول الإدارة الافتراضية:**
+**Default administrator login:**
 ```
-📧 البريد: admin@gn.tn
-🔑 كلمة المرور: admin123
+📧 Email: admin@gn.tn
+🔑 Password: admin123
 ```
 
-### ⚙️ التشغيل بدون Docker (للمطورين)
+### ⚙️ Run without Docker (for developers)
 
-إذا كنت تفضل التطوير المحلي مباشرة:
+If you prefer to develop locally:
 
 ```bash
 # Backend Setup
 cd backend
 npm install
-npx prisma db push           # إنشاء قاعدة البيانات
-npx prisma db seed           # إدراج البيانات الأولية
-npm run dev                  # تشغيل الخادم على http://localhost:4000
+npx prisma db push           # Create the database
+npx prisma db seed           # Insert initial data
+npm run dev                  # Start the server at http://localhost:4000
 
-# Frontend Setup (في Terminal جديد)
+# Frontend Setup (in a new terminal)
 cd frontend
 npm install
-npm run dev                  # تشغيل الواجهة على http://localhost:5173
+npm run dev                  # Start the interface at http://localhost:5173
 ```
 
 ---
 
-## 📋 جدول المحتويات
+## 📋 Table of Contents
 
-- [🎯 المميزات الرئيسية](#-المميزات-الرئيسية)
-- [⚙️ المكدس التقني](#-المكدس-التقني)
-- [👥 الأدوار والصلاحيات](#-الأدوار-والصلاحيات)
-- [🔐 الأمان](#-الأمان)
-- [📖 البدء السريع](#-البدء-السريع)
-- [📚 التوثيق الكامل](#-التوثيق-الكامل)
-- [❓ استكشاف الأخطاء](#-استكشاف-الأخطاء)
-- [📞 الدعم](#-الدعم)
-
----
-
-## 🎯 المميزات الرئيسية
-
-### 📦 إدارة المخزون
-- ✅ تتبع شامل للأصناف والتجهيزات
-- ✅ تنبيهات أوتوماتيكية للأصناف الناقصة
-- ✅ عمليات استقبال وتوزيع محسّنة
-- ✅ سجل كامل لحركة المخزون
-
-### 🚗 إدارة المركبات
-- ✅ تسجيل وتتبع المركبات الإدارية
-- ✅ تسجيل استهلاك الوقود اليومي
-- ✅ تقارير الكفاءة وتحليل الاستهلاك
-- ✅ متابعة حالة الصيانة
-
-### 🏢 إدارة الجهات
-- ✅ إدارة الموردين والجهات المستفيدة
-- ✅ إدارة الموظفين بكل جهة
-- ✅ تسجيل بيانات التواصل الكاملة
-- ✅ تقارير شاملة لكل جهة
-
-### 💰 إدارة الميزانيات
-- ✅ تخصيص الميزانيات بالأقسام
-- ✅ تتبع النفقات والمصروفات
-- ✅ تنبيهات عند تجاوز الميزانية
-- ✅ تقارير مالية مفصلة
-
-### 📋 وصالات التسليم
-- ✅ إنشاء وصالات رقمية مع QR codes
-- ✅ سهولة الطباعة والتوقيع
-- ✅ تتبع حالة الوصالات
-- ✅ أرشفة شاملة
-
-### 📊 لوحات المراقبة
-- ✅ لوحة مركزية للمسؤولين
-- ✅ إحصائيات حية بالوقت الفعلي
-- ✅ رسوم بيانية تفاعلية
-- ✅ صلاحيات مخصصة حسب الدور
-
-### 🔐 نظام الأمان (مصنف بمستوى عالي)
-- ✅ 6 أدوار مع صلاحيات قاسية
-- ✅ Row-Level Security على البيانات الحساسة
-- ✅ المصادقة المحددة بـ JWT
-- ✅ تشفير مستمر لكلمات المرور (bcryptjs)
-- ✅ Helmet security headers (15+ نوع حماية)
-- ✅ Rate limiting على المصادقة (5/15 دقيقة)
-- ✅ كلمات مرور قوية معروضة (8+ أحرف)
-- ✅ الجلسات الآمنة (sessionStorage بدلاً من localStorage)
-- ✅ CORS محدود للنطاقات المصرح بها فقط
-
-### 📝 سجلات التدقيق
-- ✅ تسجيل شامل لكل العمليات
-- ✅ بحث متقدم وفلترة
-- ✅ واجهة بصرية فعالة
-- ✅ تصدير التقارير
+- [🎯 Key Features](#-key-features)
+- [⚙️ Tech Stack](#️-tech-stack)
+- [👥 Roles and Permissions](#-roles-and-permissions)
+- [🔐 Security](#-security)
+- [📖 Quick Start](#-quick-start-1)
+- [📚 Full Documentation](#-full-documentation)
+- [❓ Troubleshooting](#-troubleshooting)
+- [📞 Support](#-support)
 
 ---
 
-## ⚙️ المكدس التقني
+## 🎯 Key Features
+
+### 📦 Inventory Management
+- ✅ Comprehensive tracking of items and equipment
+- ✅ Automatic alerts for low-stock items
+- ✅ Improved receiving and distribution operations
+- ✅ Complete inventory movement log
+
+### 🚗 Vehicle Management
+- ✅ Registration and tracking of administrative vehicles
+- ✅ Daily fuel consumption logging
+- ✅ Efficiency reports and consumption analysis
+- ✅ Maintenance status follow-up
+
+### 🏢 Entity Management
+- ✅ Management of suppliers and beneficiary entities
+- ✅ Management of staff within each entity
+- ✅ Full contact information records
+- ✅ Comprehensive reports for each entity
+
+### 💰 Budget Management
+- ✅ Budget allocation by department
+- ✅ Tracking of expenses and expenditures
+- ✅ Alerts when the budget is exceeded
+- ✅ Detailed financial reports
+
+### 📋 Delivery Receipts
+- ✅ Creation of digital receipts with QR codes
+- ✅ Easy printing and signing
+- ✅ Receipt status tracking
+- ✅ Comprehensive archiving
+
+### 📊 Monitoring Dashboards
+- ✅ Central dashboard for administrators
+- ✅ Live real-time statistics
+- ✅ Interactive charts
+- ✅ Custom permissions by role
+
+### 🔐 Security System (high-level classification)
+- ✅ 6 roles with strict permissions
+- ✅ Row-Level Security on sensitive data
+- ✅ Authentication via JWT
+- ✅ Continuous password hashing (bcryptjs)
+- ✅ Helmet security headers (15+ protection types)
+- ✅ Rate limiting on authentication (5 per 15 minutes)
+- ✅ Strong password enforcement (8+ characters)
+- ✅ Secure sessions (sessionStorage instead of localStorage)
+- ✅ CORS restricted to authorized domains only
+
+### 📝 Audit Logs
+- ✅ Comprehensive logging of all operations
+- ✅ Advanced search and filtering
+- ✅ Effective visual interface
+- ✅ Report export
+
+---
+
+## ⚙️ Tech Stack
 
 ### Frontend
-| التقنية | الإصدار | الغرض |
+| Technology | Version | Purpose |
 |---------|--------|-------|
-| React | 18.2 | مكتبة UI |
+| React | 18.2 | UI library |
 | TypeScript | 5.1 | Type safety |
-| Vite | 5.0 | بناء سريع |
-| Tailwind CSS | 3.4 | تصميم احترافي |
-| TanStack Query | 4.35 | إدارة الحالة |
-| Recharts | 2.10 | الرسوم البيانية |
+| Vite | 5.0 | Fast build |
+| Tailwind CSS | 3.4 | Professional design |
+| TanStack Query | 4.35 | State management |
+| Recharts | 2.10 | Charts |
 | Axios | 1.4 | HTTP client |
 
 ### Backend
-| التقنية | الإصدار | الغرض |
+| Technology | Version | Purpose |
 |---------|--------|-------|
-| Node.js | 18+ | بيئة التشغيل |
-| Express | 4.18 | إطار عمل الويب |
+| Node.js | 18+ | Runtime environment |
+| Express | 4.18 | Web framework |
 | TypeScript | 5.1 | Type safety |
-| Prisma ORM | 5.0 | الوصول لقاعدة البيانات |
-| PostgreSQL | 15 | قاعدة البيانات |
-| JWT | 9.0 | المصادقة |
-| Helmet | 8.1 | Security headers (15+ نوع) |
+| Prisma ORM | 5.0 | Database access |
+| PostgreSQL | 15 | Database |
+| JWT | 9.0 | Authentication |
+| Helmet | 8.1 | Security headers (15+ types) |
 | express-rate-limit | 8.3 | Rate limiting |
-| bcryptjs | 2.4 | تشفير كلمات المرور |
-| Zod | 3.22 | التحقق من البيانات |
+| bcryptjs | 2.4 | Password hashing |
+| Zod | 3.22 | Data validation |
 
 ### Infrastructure
 - Docker 24+ & Docker Compose 2.x
@@ -201,201 +201,201 @@ npm run dev                  # تشغيل الواجهة على http://localhost
 
 ---
 
-## 👥 الأدوار والصلاحيات
+## 👥 Roles and Permissions
 
-| الدور | الوصول | الصلاحيات |
+| Role | Access | Permissions |
 |------|--------|----------|
-| **ADMIN** ⚙️ | الكل | إنشاء، تعديل، حذف، لوحة تحكم كاملة |
-| **SECTION_CHIEF** 👨‍💼 | وحدتها | إنشاء، تعديل، حذف على وحدتها |
-| **USER** 👤 | وحدتها | إنشاء، عرض فقط على وحدتها |
-| **REGION_CHIEF** 🎖️ | المنطقة | عرض فقط - قراءة فقط |
-| **BATTALION_COMMANDER** 🎯 | الكتيبة | عرض فقط - قراءة فقط |
-| **DISTRICT_MANAGER** 📊 | المقاطعة | عرض فقط - قراءة فقط |
+| **ADMIN** ⚙️ | Everything | Create, edit, delete, full control panel |
+| **SECTION_CHIEF** 👨‍💼 | Own unit | Create, edit, delete within own unit |
+| **USER** 👤 | Own unit | Create and view only within own unit |
+| **REGION_CHIEF** 🎖️ | Region | View only - read-only |
+| **BATTALION_COMMANDER** 🎯 | Battalion | View only - read-only |
+| **DISTRICT_MANAGER** 📊 | District | View only - read-only |
 
 ---
 
-## 🔐 الأمان
+## 🔐 Security
 
-### ✅ جميع 22 ضعف أمني تم إصلاحها
+### ✅ All 22 Security Vulnerabilities Fixed
 
-#### 🔴 الضعفيات الحرجة (4/4 ✅)
-1. **كلمات المرور المشفرة الصريحة** - تم نقلها إلى متغيرات البيئة
-2. **CORS غير محدود** - تم التحديد للنطاقات المصرح بها فقط
-3. **كلمات مرور افتراضية لكل المستخدمين** - تم توليد كلمات مرور فريدة
-4. **كلمة رمز قاعدة البيانات مشفرة** - تم نقلها إلى متغيرات البيئة
+#### 🔴 Critical Vulnerabilities (4/4 ✅)
+1. **Hardcoded plaintext passwords** - Moved to environment variables
+2. **Unrestricted CORS** - Restricted to authorized domains only
+3. **Default passwords for all users** - Unique passwords are now generated
+4. **Hardcoded database password** - Moved to environment variables
 
-#### 🟠 الضعفيات العالية (7/7 ✅)
-- حد حجم الجسم الكبير (50MB → 10MB)
-- عدم وجود rate limiting - تم إضافة: 5 محاولات/15 دقيقة للدخول
-- JWT في localStorage - تم النقل إلى sessionStorage (يُمسح عند إغلاق التبويب)
-- بيانات المستخدم في localStorage - تم النقل إلى sessionStorage
-- عدم وجود حماية CSRF - تم التحديد مع Helmet + CORS محدود
-- عدم وجود رؤوس أمان - تم إضافة Helmet (15+ نوع حماية)
-- انتحال رؤوس IP - تم استخدام req.ip الآمن مع trust proxy
+#### 🟠 High Vulnerabilities (7/7 ✅)
+- Large request body limit (50MB → 10MB)
+- No rate limiting - Added: 5 login attempts per 15 minutes
+- JWT in localStorage - Moved to sessionStorage (cleared when the tab is closed)
+- User data in localStorage - Moved to sessionStorage
+- No CSRF protection - Addressed with Helmet + restricted CORS
+- No security headers - Added Helmet (15+ protection types)
+- IP header spoofing - Secure req.ip used with trust proxy
 
-#### 🟡 الضعفيات المتوسطة (6/6 ✅)
-- كلمات مرور ضعيفة - تم فرض 8+ أحرف مع uppercase + lowercase + رقم + رمز خاص
-- هجمات توقيت - تم استخدام bcryptjs (ثابت الوقت)
-- معاملات غير محققة - تم التحقق بـ Zod لكل المدخلات
-- تصعيد الامتيازات - تم فرض التحقق من الدور في كل عملية
-- رسائل خطأ عامة - تم توفير رسائل واضحة بدون تسرب معلومات
-- فك التسلسل غير الآمن - تم استخدام Zod + Prisma ORM
+#### 🟡 Medium Vulnerabilities (6/6 ✅)
+- Weak passwords - Enforced 8+ characters with uppercase + lowercase + number + special character
+- Timing attacks - bcryptjs used (constant-time)
+- Unvalidated parameters - Validated with Zod for all inputs
+- Privilege escalation - Role verification enforced on every operation
+- Generic error messages - Clear messages provided without information leakage
+- Insecure deserialization - Zod + Prisma ORM used
 
-#### 🔵 الضعفيات المنخفضة (5/5 ✅)
-- جميع المشاكل المتعلقة بـ logging والأداء تم معالجتها
+#### 🔵 Low Vulnerabilities (5/5 ✅)
+- All issues related to logging and performance have been addressed
 
-### 🛡️ آليات الحماية المطبقة
+### 🛡️ Implemented Protection Mechanisms
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│ 🔐 SECURITY LAYERS (طبقات الأمان المطبقة)                   │
+│ 🔐 SECURITY LAYERS (Implemented security layers)            │
 ├─────────────────────────────────────────────────────────────┤
-│ 1. Authentication: JWT مع توقيع آمن                         │
-│ 2. Authorization: 6 أدوار مع RLS على قاعدة البيانات       │
-│ 3. Passwords: bcryptjs + 8+ أحرف مع تعقيد                  │
-│ 4. Headers: Helmet (15+ حماية)                             │
-│ 5. Rate Limiting: 5/15 min للدخول، 3/ساعة للتسجيل          │
-│ 6. Storage: sessionStorage (يُمسح عند إغلاق التبويب)        │
-│ 7. CORS: محيط بالنطاقات المصرح بها فقط                      │
-│ 8. Validation: Zod schemas لكل المدخلات                     │
-│ 9. Audit: تسجيل شامل لكل العمليات                          │
-│ 10.Secrets: متغيرات البيئة الآمنة (ليست في Git)             │
-│ 11.Network: شبكة معزولة Docker مع معزول الموارد             │
-│ 12.Monitoring: سجلات آمنة مع حدود على الحجم                 │
+│ 1. Authentication: JWT with secure signing                  │
+│ 2. Authorization: 6 roles with database-level RLS           │
+│ 3. Passwords: bcryptjs + 8+ characters with complexity      │
+│ 4. Headers: Helmet (15+ protections)                        │
+│ 5. Rate Limiting: 5/15 min for login, 3/hour for signup     │
+│ 6. Storage: sessionStorage (cleared when tab is closed)     │
+│ 7. CORS: Restricted to authorized domains only              │
+│ 8. Validation: Zod schemas for all inputs                   │
+│ 9. Audit: Comprehensive logging of all operations           │
+│ 10.Secrets: Secure environment variables (not in Git)       │
+│ 11.Network: Isolated Docker network with resource isolation │
+│ 12.Monitoring: Secure logs with size limits                 │
 └─────────────────────────────────────────────────────────────┘
 ```
 
-### 🔑 إدارة الأسرار
+### 🔑 Secrets Management
 
 ```bash
-# جميع الأسرار تُدار عبر .env
+# All secrets are managed via .env
 INITIAL_ADMIN_EMAIL=admin@gn.tn
 INITIAL_ADMIN_PASSWORD=admin123
-JWT_SECRET=<32+ حرف عشوائي>
-POSTGRES_PASSWORD=<32+ حرف عشوائي>
-APP_PASSWORD=<32+ حرف عشوائي>
+JWT_SECRET=<32+ random characters>
+POSTGRES_PASSWORD=<32+ random characters>
+APP_PASSWORD=<32+ random characters>
 
-# ملف .env ليس في Git (في .gitignore)
-# استخدم .env.example كنموذج
+# The .env file is not in Git (it is in .gitignore)
+# Use .env.example as a template
 ```
 
-## 📖 البدء السريع
+## 📖 Quick Start
 
-### المتطلبات
-- Docker 24+ و Docker Compose v2+ (الخيار الموصى به)
-- أو: Node.js 18+ و PostgreSQL 15+ (للتطوير المحلي)
+### Requirements
+- Docker 24+ and Docker Compose v2+ (recommended option)
+- Or: Node.js 18+ and PostgreSQL 15+ (for local development)
 
-### مع Docker (30 ثانية)
+### With Docker (30 seconds)
 
-#### 1️⃣ استنساخ وتشغيل
+#### 1️⃣ Clone and run
 ```bash
 git clone <repository-url>
 cd whearhouse-copilot
 docker compose up --build
 ```
 
-#### 2️⃣ انتظر 15-20 ثانية ثم افتح
-- 🌐 **الواجهة:** http://localhost:3002
+#### 2️⃣ Wait 15-20 seconds, then open
+- 🌐 **Interface:** http://localhost:3002
 - 🔌 **API:** http://localhost:4000
-- 🗄️ **قاعدة البيانات:** localhost:5434
+- 🗄️ **Database:** localhost:5434
 
-#### 3️⃣ بيانات الدخول
+#### 3️⃣ Login credentials
 ```
-البريد: admin@gn.tn
-كلمة المرور: admin123
+Email: admin@gn.tn
+Password: admin123
 ```
 
-### بدون Docker (للتطوير المحلي)
+### Without Docker (for local development)
 
 #### Backend
 ```bash
 cd backend
 npm install
-npx prisma db push          # إنشاء قاعدة البيانات
-node seed.js               # إدراج البيانات الأولية
-npm run dev                # تشغيل الخادم (localhost:4000)
+npx prisma db push          # Create the database
+node seed.js               # Insert initial data
+npm run dev                # Start the server (localhost:4000)
 ```
 
 #### Frontend
 ```bash
 cd frontend
 npm install
-npm run dev                # تشغيل الواجهة (localhost:5173)
+npm run dev                # Start the interface (localhost:5173)
 ```
 
-### أوامر مفيدة
+### Useful Commands
 
 ```bash
-# إيقاف جميع الحاويات
+# Stop all containers
 docker compose down
 
-# حذف البيانات وإعادة تشغيل
+# Delete data and restart
 docker compose down -v
 docker compose up -d
 
-# عرض السجلات
+# View logs
 docker compose logs -f backend
 docker compose logs -f frontend
 
-# الدخول للـ shell
+# Enter the shell
 docker compose exec backend sh
 docker compose exec postgres psql -U postgres
 ```
 
 ---
 
-## 📚 التوثيق الكامل
+## 📚 Full Documentation
 
-لمزيد من المعلومات التفصيلية، راجع [DOCUMENTATION.md](DOCUMENTATION.md) الذي يتضمن:
+For more detailed information, see [DOCUMENTATION.md](DOCUMENTATION.md), which includes:
 
-- 🏗️ **هندسة النظام:** معمارية الكود وتصميم المشروع
-- 🔌 **API Reference:** توثيق جميع نقاط الاتصال
-- 📊 **مخططات البيانات:** تصور تدفق البيانات
-- 🛠️ **دليل التطوير:** كيفية المساهمة والتطوير المحلي
-- 🚀 **دليل النشر:** نشر في بيئات مختلفة
-- 🔒 **تفاصيل الأمان:** شرح مفصل لكل إصلاح أمني (22 ضعفية)
-- 🧪 **الاختبار والتحقق:** كيفية اختبار الأمان
+- 🏗️ **System Architecture:** Code architecture and project design
+- 🔌 **API Reference:** Documentation of all endpoints
+- 📊 **Data Diagrams:** Data flow visualization
+- 🛠️ **Development Guide:** How to contribute and develop locally
+- 🚀 **Deployment Guide:** Deploying to different environments
+- 🔒 **Security Details:** Detailed explanation of each security fix (22 vulnerabilities)
+- 🧪 **Testing and Verification:** How to test security
 
 ---
 
-## ❓ استكشاف الأخطاء
+## ❓ Troubleshooting
 
-### لا أستطيع تسجيل الدخول
+### I can't log in
 ```bash
-# تحقق من أن backend يعمل
+# Check that the backend is running
 docker compose logs backend --tail=20
 
-# تحقق من بيانات الدخول (افتراضي)
-# البريد: admin@gn.tn
-# كلمة المرور: admin123
+# Check the login credentials (default)
+# Email: admin@gn.tn
+# Password: admin123
 ```
 
-### المنافذ مشغولة
+### Ports are in use
 ```bash
-# غيّر البيانات في docker-compose.yml
-# من: 127.0.0.1:3002:3000
-# إلى: 127.0.0.1:3003:3000  (رقم مختلف)
+# Change the values in docker-compose.yml
+# From: 127.0.0.1:3002:3000
+# To:   127.0.0.1:3003:3000  (a different number)
 ```
 
-### قاعدة البيانات لا تتصل
+### Database won't connect
 ```bash
-# أعد تشغيل جميع الحاويات
+# Restart all containers
 docker compose down -v
 docker compose up --build
 ```
 
-### رسائل خطأ أمنية
-جيد! هذا يعني أن الحماية تعمل. تحقق من:
-- **Rate limiting:** انتظر 15 دقيقة بعد 5 محاولات فاشلة
-- **CORS:** تأكد من أن المتصفح يدعم الطلب من نفس المنطقة
-- **Headers:** تحقق من أن Helmet يضيف الرؤوس بشكل صحيح
+### Security error messages
+Good! This means the protections are working. Check:
+- **Rate limiting:** Wait 15 minutes after 5 failed attempts
+- **CORS:** Make sure the browser supports the request from the same origin
+- **Headers:** Check that Helmet is adding the headers correctly
 
-### الأداء بطيء
+### Slow performance
 ```bash
-# تحقق من استهلاك الموارد
+# Check resource usage
 docker stats
 
-# يجب أن تكون الحاويات ضمن:
+# Containers should stay within:
 # PostgreSQL: < 512MB
 # Backend: < 1GB
 # Frontend: < 512MB
@@ -403,88 +403,88 @@ docker stats
 
 ---
 
-## 📞 الدعم
+## 📞 Support
 
-للمساعدة أو الإبلاغ عن مشاكل:
+For help or to report issues:
 
-1. **تحقق من التوثيق:** [DOCUMENTATION.md](DOCUMENTATION.md)
-2. **اطلب المساعدة:** فتح Issue في المستودع
-3. **المساهمة:** قدم Pull Request مع التحسينات
+1. **Check the documentation:** [DOCUMENTATION.md](DOCUMENTATION.md)
+2. **Ask for help:** Open an Issue in the repository
+3. **Contribute:** Submit a Pull Request with improvements
 
-اختر أحد الخيارات:
-- 📖 **التوثيق:** راجع [DOCUMENTATION.md](DOCUMENTATION.md)
-- 🐛 **الإبلاغ عن خطأ:** فتح GitHub Issue
-- 🤝 **المساهمة:** نرحب بـ Pull Requests
-- 💬 **النقاش:** فتح Discussion للأفكار
+Choose one of the options:
+- 📖 **Documentation:** See [DOCUMENTATION.md](DOCUMENTATION.md)
+- 🐛 **Report a bug:** Open a GitHub Issue
+- 🤝 **Contribute:** Pull Requests are welcome
+- 💬 **Discuss:** Open a Discussion for ideas
 
 ---
 
-## 📁 هيكل المشروع
+## 📁 Project Structure
 
 ```
 whearhouse-copilot/
 ├── backend/              # Node.js + Express + Prisma
 │   ├── src/
-│   │   ├── controllers/  # معالجات HTTP (17)
-│   │   ├── services/     # العمليات (17)
-│   │   ├── routes/       # المسارات (18+)
-│   │   ├── middleware/   # الحماية والتدقيق
-│   │   ├── validation/   # التحقق (Zod)
-│   │   └── utils/        # دوال مساعدة
-│   └── prisma/          # نموذج قاعدة البيانات
+│   │   ├── controllers/  # HTTP handlers (17)
+│   │   ├── services/     # Operations (17)
+│   │   ├── routes/       # Routes (18+)
+│   │   ├── middleware/   # Security and auditing
+│   │   ├── validation/   # Validation (Zod)
+│   │   └── utils/        # Helper functions
+│   └── prisma/          # Database model
 │
 ├── frontend/             # React + TypeScript + Vite
 │   ├── src/
-│   │   ├── pages/       # 17 صفحة رئيسية
-│   │   ├── components/  # 50+ مكون قابل لإعادة الاستخدام
-│   │   ├── services/    # عملاء API
-│   │   ├── context/     # إدارة الحالة
-│   │   └── utils/       # دوال مساعدة
+│   │   ├── pages/       # 17 main pages
+│   │   ├── components/  # 50+ reusable components
+│   │   ├── services/    # API clients
+│   │   ├── context/     # State management
+│   │   └── utils/       # Helper functions
 │   └── index.html
 │
-├── docker-compose.yml    # التركيب متعدد الحاويات
-├── .env.example          # نموذج الإعدادات
-├── DOCUMENTATION.md      # التوثيق الكامل (جميع التفاصيل)
-└── README.md            # هذا الملف (نظرة عامة سريعة)
+├── docker-compose.yml    # Multi-container setup
+├── .env.example          # Configuration template
+├── DOCUMENTATION.md      # Full documentation (all details)
+└── README.md            # This file (quick overview)
 ```
 
 ---
 
-## 📈 الإحصائيات
+## 📈 Statistics
 
 ```
 📊 Project Statistics
-├── Frontend: 17 صفحة + 50+ مكون
-├── Backend: 18 route group + 17 خدمة
-├── Database: 17 جدول مع RLS
-├── Security: 22/22 ثغرة تم إصلاحها ✅
+├── Frontend: 17 pages + 50+ components
+├── Backend: 18 route groups + 17 services
+├── Database: 17 tables with RLS
+├── Security: 22/22 vulnerabilities fixed ✅
 ├── Languages: TypeScript 100%
 └── Docker: fully containerized
 ```
 
 ---
 
-## 📄 الترخيص
+## 📄 License
 
-هذا المشروع مرخص تحت MIT License - انظر للتفاصيل.
+This project is licensed under the MIT License - see the details.
 
 ---
 
 <div align="center">
 
-**تم بناؤه بـ ❤️ للأمان والأداء**
+**Built with ❤️ for security and performance**
 
-✅ جميع 22 ضعفية أمنية تم إصلاحها  
-✅ النظام آمن وجاهز للإنتاج  
-✅ توثيق شامل متاح
+✅ All 22 security vulnerabilities fixed  
+✅ The system is secure and production-ready  
+✅ Comprehensive documentation available
 
-**إذا وجدت البرنامج مفيداً:**
-- ⭐ أضف نجمة للمستودع
-- 💬 شارك الملاحظات والاقتراحات
-- 🐛 أبلِغ عن الأخطاء إذا واجهت أي مشاكل
+**If you found the software useful:**
+- ⭐ Star the repository
+- 💬 Share feedback and suggestions
+- 🐛 Report bugs if you encounter any issues
 
 ---
 
-**الإصدار:** 2.0.0 | **آخر تحديث:** 2026-04-05 | **الحالة:** ✅ منتج
+**Version:** 2.0.0 | **Last updated:** 2026-04-05 | **Status:** ✅ Production
 
 </div>
